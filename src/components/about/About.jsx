@@ -1,7 +1,7 @@
 import React from 'react'
 import './about.css'
 import profile from '../../assets/profile.jpeg'
-import CV from '../../assets/sanketh.pdf'
+import CV from '../../assets/Sanketh_B_M_Resume.pdf'
 import Info from './Info'
 
 const About = () => {
